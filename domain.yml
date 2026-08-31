@@ -21,3 +21,11 @@ actions:
 session_config:
   session_expiration_time: 60
   carry_over_slots_to_new_session: true
+
+
+slots:
+  last_joke_setup:
+    type: text
+    mappings:
+    - type: custom
+

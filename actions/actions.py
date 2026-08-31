@@ -12,7 +12,7 @@ from typing import Any, Text, Dict, List
 
 from rasa_sdk import Action, Tracker
 from rasa_sdk.executor import CollectingDispatcher
-
+from rasa_sdk.events import SlotSet
 
 class ActionFunnyDummyJokes(Action):
 
@@ -33,13 +33,14 @@ class ActionFunnyDummyJokes(Action):
         
             joke = response.json()
             text = f"{joke['setup']}... Punchline {joke['punchline']}"
-
             
-
-            return []
+            dispatcher.utter_message(text=text)
+            return [SlotSet("last_joke_setup", joke["setup"])]
+        
         except requests.exceptions.RequestException as e:
             print(f"Joke API failed: {e}")
             text = "I couldn't fetch a joke right now, but here's a virtual high five instead! 🖐️... for you, insignifican being."
+            dispatcher.utter_message(text=text)
+            return []
 
-        dispatcher.utter_message(text=text)
-        return []
+        
