@@ -1,0 +1,48 @@
+{
+  "text": {
+    "hey": 4,
+    "hello": 3,
+    "hi": 5,
+    "there": 14,
+    "hallo": 2,
+    "hola": 6,
+    "whats": 18,
+    "up": 16,
+    "how": 7,
+    "you": 19,
+    "doing": 1,
+    "i": 8,
+    "need": 10,
+    "to": 15,
+    "print": 12,
+    "lets": 9,
+    "prnt": 13,
+    "want": 17,
+    "could": 0,
+    "please": 11
+  },
+  "intent": {
+    "greet": 0,
+    "print": 1
+  },
+  "response": null,
+  "action_name": {
+    "action_listen": 7,
+    "action_restart": 8,
+    "action_session_start": 10,
+    "action_default_fallback": 4,
+    "action_deactivate_loop": 1,
+    "action_revert_fallback_events": 9,
+    "action_default_ask_affirmation": 2,
+    "action_default_ask_rephrase": 3,
+    "action_two_stage_fallback": 11,
+    "action_unlikely_intent": 12,
+    "action_back": 0,
+    "action_extract_slots": 5,
+    "action_funny_dummy_jokes": 6,
+    "utter_greet": 13,
+    "utter_print": 14
+  },
+  "action_text": null,
+  "intent_response_key": null
+}

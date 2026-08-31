@@ -2,32 +2,21 @@ version: "3.1"
 
 intents:
   - greet
-  - goodbye
-  - affirm
-  - deny
-  - mood_great
-  - mood_unhappy
-  - bot_challenge
+  - print
+  
 
 responses:
+  # utter_goodbye:
+  # - text: "Im glad to hear you are leaving the chat. Good bye"
+  # utter_say_name:
+  # - text: your name is (here future name)
   utter_greet:
-  - text: "Hey! How are you?"
+  - text : hi there, you lower than average individual
+  utter_print:
+  - text: do i look like a Canon PIXMA TS4320 to you? see ya.
 
-  utter_cheer_up:
-  - text: "Here is something to cheer you up:"
-    image: "https://i.imgur.com/nGF1K8f.jpg"
-
-  utter_did_that_help:
-  - text: "Did that help you?"
-
-  utter_happy:
-  - text: "Great, carry on!"
-
-  utter_goodbye:
-  - text: "Bye"
-
-  utter_iamabot:
-  - text: "I am a bot, powered by Rasa."
+actions:
+  - action_funny_dummy_jokes
 
 session_config:
   session_expiration_time: 60

@@ -6,22 +6,40 @@
 
 
 # This is a simple example for a custom action which utters "Hello World!"
+import requests
 
-# from typing import Any, Text, Dict, List
-#
-# from rasa_sdk import Action, Tracker
-# from rasa_sdk.executor import CollectingDispatcher
-#
-#
-# class ActionHelloWorld(Action):
-#
-#     def name(self) -> Text:
-#         return "action_hello_world"
-#
-#     def run(self, dispatcher: CollectingDispatcher,
-#             tracker: Tracker,
-#             domain: Dict[Text, Any]) -> List[Dict[Text, Any]]:
-#
-#         dispatcher.utter_message(text="Hello World!")
-#
-#         return []
+from typing import Any, Text, Dict, List
+
+from rasa_sdk import Action, Tracker
+from rasa_sdk.executor import CollectingDispatcher
+
+
+class ActionFunnyDummyJokes(Action):
+
+    def name(self) -> Text:
+        return "action_funny_dummy_jokes"
+
+    def run(
+            self, 
+            dispatcher: CollectingDispatcher,
+            tracker: Tracker,
+            domain: Dict[Text, Any]) -> List[Dict[Text, Any]]:
+
+        try: 
+            response = requests.get(
+                "https://official-joke-api.appspot.com/random_joke",
+                timeout=5
+            )
+        
+            joke = response.json()
+            text = f"{joke['setup']}... Punchline {joke['punchline']}"
+
+            
+
+            return []
+        except requests.exceptions.RequestException as e:
+            print(f"Joke API failed: {e}")
+            text = "I couldn't fetch a joke right now, but here's a virtual high five instead! 🖐️... for you, insignifican being."
+
+        dispatcher.utter_message(text=text)
+        return []

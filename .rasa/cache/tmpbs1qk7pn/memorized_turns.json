@@ -1,0 +1,8 @@
+{
+  "lookup": {
+    "eJyLrq6NBQAEOAGx": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktS8Wh2F0uLUIiuF6sy8ktS8EiuF9KLU1JLa2lgA6dwbhQ==": "utter_greet",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktS8Wh2F0uLUIiuF6sy8ktS8EiuF9KLU1JJaAmaUlpSkFsVDlOIyIRYAQvc0lw==": "action_funny_dummy_jokes",
+    "eJydzEEKgCAQheGrzAE8gVeJGKJeYeUYOgYi3r1FbSNo9354fF1thuoRcfIwqgtiqd6DZfCw9MTukkKaoZwQLVUnClFLSwS0fRhZFZHv6z/hiTmLFJ6y94XXsCG9cv0FN25TEg==": "action_listen"
+  }
+}
